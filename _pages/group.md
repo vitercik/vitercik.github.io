@@ -29,7 +29,7 @@ nav_order: 4
 
 #### PhD students
 
-- [Ishani Karmarkar](https://ishanikarmarkar.github.io/), co-advised with Aaron Sidford, Google
+- [Ishani Karmarkar](https://ishanikarmarkar.github.io/), co-advised with Aaron Sidford.
 
 #### Postdocs
 
